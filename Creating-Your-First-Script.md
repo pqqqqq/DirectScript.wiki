@@ -46,10 +46,10 @@ Arrays are a collection of any of the above, itself, or maps. They can have any 
 Maps are a collection of mapped entries. Basically, every key its value pair. You can retrieve the value of a value by its corresponding key. In the example, {"hello" : 5, "world", false}, "hello" is paired with 5, and "world" is paired with false.
 
 # Getting started #
-After placing the DirectScript.jar file into the mods/ directory, start up your server. You'll notice a scripts/ folder will be created at the root of your server. Any _script file_ (which may be embedded inside another directory) contained here, that has the extension .ds, will be executed.
+After placing the DirectScript.jar file into the mods/ directory, start up your server. You'll notice a scripts/ folder will be created at the root of your server. Any [script file](https://github.com/pqqqqq/DirectScript/wiki/Creating-Your-First-Script#script-files) (which may be embedded inside another directory) contained here, that has the extension .ds, will be executed.
 
 ## Creating a script ##
-After creating a file with the .ds extension, open the file for editing. To begin, we must first open a _script_ block.
+After creating a file with the .ds extension, open the file for editing. To begin, we must first open a [script](https://github.com/pqqqqq/DirectScript/wiki/Creating-Your-First-Script#scripts) block.
 
 ```
 script ("My first script") {
@@ -76,7 +76,7 @@ script ("My first script") {
 For cleanliness, it is recommended to indent your script for each line in a new brace. It increases readability and your ability to figure out what is going wrong, or right.
 
 ### Performing a function ###
-Next, we have to do something! To find out who this mysterious player is that's joining, we must use an _event variable_. The main player has the _event variable_ <"Player">. We can use the @send statement, and give the player a friendly message.
+Next, we have to do something! To find out who this mysterious player is that's joining, we must use an [event variable](https://github.com/pqqqqq/DirectScript/wiki/Creating-Your-First-Script#event-variables). The main player has the event variable <"Player">. We can use the @send statement, and give the player a friendly message.
 
 ```
 script ("My first script") {
