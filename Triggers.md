@@ -6,7 +6,7 @@ This trigger fires when an entity or a player attacks another entity or player.
     }
 
 # Block Break #
-This trigger fires when a player breaks a block. This includes when a player indirectly breaks a block such as tnt ignited by a player.
+This trigger fires when a block is broken by any means other than a player.
 
     script("Your Block Break Script Name Here") {  
 	    trigger("blockbreak")  
@@ -17,6 +17,13 @@ This trigger fires when a player interacts with a block. This can occur by eithe
 
     script("Your Block Interact Script Name Here") {
 	    trigger("interactBlock")
+    }
+
+# Block Place #
+This trigger fires when a block is placed by any means other than a player. This does not include natural growth of flora.
+
+    script("Your Block Place Script Name Here") {  
+	    trigger("blockplace")  
     }
 
 # Entity Interact #
