@@ -33,13 +33,12 @@ This trigger fires when a player executes a command.
 	    trigger("command")  
     }  
 
-<details> 
-  <summary>You can also specify a command or list of commands that will trigger.</summary>
+You can also specify a command or list of commands that will trigger.  
+
     script("Your Command Script Name Here") {  
         trigger("command")  
         command("CommandName")  
     }   
-</details>
 
 Custom commands are easily created by specifying a command that does not current exist and then cancelling the event to disable the warning about the command not existing.  
 
