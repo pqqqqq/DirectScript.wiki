@@ -55,6 +55,13 @@ This trigger fires when an entity spawns in the world.
 	    trigger("entityspawn")  
     }
 
+# Explosion #
+This trigger fires when an explosion occurs.
+
+    script("Your Explosion Script Name Here") {  
+	    trigger("explosion")  
+    }
+
 # Interact Entity #
 This trigger fires when a player interacts with an entity. This can occur by either left clicking or right clicking on an entity.
 
@@ -82,6 +89,13 @@ This trigger fires when a block is placed by a player.
 
     script("Your Player Block Place Script Name Here") {  
 	    trigger("playerblockplace")  
+    }
+
+# Player Respawn #
+This trigger fires when a player respawns.
+
+    script("Your Player Respawn Script Name Here") {  
+	    trigger("playerRespawn")  
     }
 
 # Timer #
