@@ -55,6 +55,14 @@ This trigger fires when a player interacts with an entity. This can occur by eit
 	    trigger("interactEntity")  
     }
 
+# Move #
+
+This trigger fires when a player changes location.  
+
+    script("Your Move Script Name Here") {  
+	    trigger("move")  
+    }
+
 # Player Block Break #
 This trigger fires when a block is broken by a player. This blocks broken indirectly but still caused by a player; such as a block of tnt detonating and breaking blocks.
 
