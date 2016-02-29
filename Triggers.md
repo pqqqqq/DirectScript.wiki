@@ -48,10 +48,17 @@ Custom commands are easily created by specifying a command that does not current
         @cancel()  
     }  
 
-# Entity Interact #
+# Entity Spawn #
+This trigger fires when an entity spawns in the world.
+
+    script("Your Entity Spawn Script Name Here") {  
+	    trigger("entityspawn")  
+    }
+
+# Interact Entity #
 This trigger fires when a player interacts with an entity. This can occur by either left clicking or right clicking on an entity.
 
-    script("Your Entity Interact Script Name Here") {  
+    script("Your Interact Entity Script Name Here") {  
 	    trigger("interactEntity")  
     }
 
