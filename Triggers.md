@@ -40,6 +40,14 @@ You can also specify a command or list of commands that will trigger.
         command("CommandName")  
     }  
 
+Custom commands are easily created by specifying a command that does not current exist and then cancelling the event to disable the warning about the command not existing.  
+
+    script("Your Command Script Name Here") {  
+        trigger("command")  
+        command("CustomCommandName")
+        @cancel()  
+    }  
+
 # Entity Interact #
 This trigger fires when a player interacts with an entity. This can occur by either left clicking or right clicking on an entity.
 
