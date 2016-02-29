@@ -8,7 +8,7 @@ This trigger fires when an entity or a player attacks another entity or player.
 # Block Break #
 This trigger fires when a player breaks a block. This includes when a player indirectly breaks a block such as tnt ignited by a player.
 
-    script("Your Block Break Script Here") {  
+    script("Your Block Break Script Name Here") {  
 	    trigger("blockbreak")  
     }
 
