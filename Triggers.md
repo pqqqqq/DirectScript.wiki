@@ -1,8 +1,3 @@
-<details> 
-  <summary>Q1: What is the best Language in the World? </summary>
-   A1: JavaScript 
-</details>
-
 # Attack #
 This trigger fires when an entity or a player attacks another entity or player.
 
@@ -38,6 +33,13 @@ This trigger fires when a player executes a command.
 	    trigger("command")  
     }  
 
+<details> 
+  <summary>You can also specify a command or list of commands that will trigger.</summary>
+    script("Your Command Script Name Here") {  
+        trigger("command")  
+        command("CommandName")  
+    }   
+</details>
 You can also specify a command or list of commands that will trigger.  
 
     script("Your Command Script Name Here") {  
