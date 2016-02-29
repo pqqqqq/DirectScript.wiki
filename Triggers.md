@@ -27,11 +27,11 @@ This trigger fires when a block is placed by any means other than a player. This
     }
 
 # Command #
-This trigger fires when a player executes a command.
+This trigger fires when a player executes a command.  
     script("Your Command Script Name Here") {  
 	    trigger("command")  
     }  
-You can also specify a command or list of commands that will trigger.
+You can also specify a command or list of commands that will trigger.  
     script("Your Command Script Name Here") {  
 	    trigger("command")  
             command("CommandName")
