@@ -26,6 +26,17 @@ This trigger fires when a block is placed by any means other than a player. This
 	    trigger("blockplace")  
     }
 
+# Command #
+This trigger fires when a player executes a command.
+    script("Your Command Script Name Here") {  
+	    trigger("command")  
+    }
+You can also specify a command or list of commands that will trigger.
+    script("Your Command Script Name Here") {  
+	    trigger("command")  
+            command("CommandName")
+    }
+
 # Entity Interact #
 This trigger fires when a player interacts with an entity. This can occur by either left clicking or right clicking on an entity.
 
@@ -36,8 +47,8 @@ This trigger fires when a player interacts with an entity. This can occur by eit
 # Player Block Break #
 This trigger fires when a block is broken by a player. This blocks broken indirectly but still caused by a player; such as a block of tnt detonating and breaking blocks.
 
-    script("Your Player Block Place Script Name Here") {  
-	    trigger("playerblockplace")  
+    script("Your Player Block Break Script Name Here") {  
+	    trigger("playerblockbreak")  
     }
 
 # Player Block Place #
