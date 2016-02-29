@@ -1,5 +1,3 @@
-# Triggers #
-
 # Attack #
 This trigger fires when an entity or a player attacks another entity or player.
 
