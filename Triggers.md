@@ -33,8 +33,8 @@ This trigger fires when a player executes a command.
     }  
 You can also specify a command or list of commands that will trigger.  
     script("Your Command Script Name Here") {  
-	    trigger("command")  
-            command("CommandName")
+        trigger("command")  
+        command("CommandName")  
     }  
 
 # Entity Interact #
