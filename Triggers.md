@@ -33,6 +33,20 @@ This trigger fires when a player interacts with an entity. This can occur by eit
 	    trigger("interactEntity")  
     }
 
+# Player Block Break #
+This trigger fires when a block is broken by a player. This blocks broken indirectly but still caused by a player; such as a block of tnt detonating and breaking blocks.
+
+    script("Your Player Block Place Script Name Here") {  
+	    trigger("playerblockplace")  
+    }
+
+# Player Block Place #
+This trigger fires when a block is placed by a player.
+
+    script("Your Player Block Place Script Name Here") {  
+	    trigger("playerblockplace")  
+    }
+
 # Timer #
 This trigger fires at a variable interval. This interval is in miliseconds so keep this in mind when deciding how often you want the trigger to fire.
 
