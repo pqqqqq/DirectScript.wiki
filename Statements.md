@@ -1,4 +1,4 @@
-Statements are actions, they do something, and may also return something. Statements are categorized into generic (language-based) statements, Sponge statements and internal statements.
+Statements are actions, they do something, and may also return something. Statements are categorized into [generic (language-based) statements](https://github.com/pqqqqq/DirectScript/wiki/Statements#generic-statements), Sponge statements and internal statements.
 
 # Generic Statements #
 Below is a full list of current generic statements, what they do, and an example of each.  
