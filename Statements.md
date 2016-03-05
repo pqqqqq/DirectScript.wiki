@@ -292,4 +292,501 @@ This would print hello, 5 key, value on separate lines.
 **Description:** Prints something out to the console.  
 **Example:** print("Hello World!") would print Hello World! to the console.  
 
-TODO: Finish statements
+### Remove Index ###
+**Usage:** removeindex(variable, index)  
+**Description:** Removes the value at the index of a variable whose value is a array.  
+**Example:**  
+```
+variable = {"hello", "goodbye"}
+removeindex(variable, 1)
+print(variable)
+```
+
+This would print {"goodbye")
+
+### Remove ###
+**Usage:** remove(variable, key)  
+**Description:** Removes the key-value pair of a map in variable.  
+**Example:**  
+```
+variable = {"hello" : 1, "goodbye" : 2}
+remove(variable, "hello")
+print(variable)
+```
+
+This would print {"goodbye" : 2)
+
+### Return ###
+Documentation needed
+
+### Schedule ###
+**Usage:** schedule(_\*delay\*_, _\*\interval*_)  
+**Description:** Schedules a delayed, or repeated task. If no delay is specified (or is 0), the task will execute on the next tick. If no tick is specified (or is 0), the task will only execute once. The times are all formattable (9s would be 9 seconds).  
+**Example:**  
+```
+schedule("10s500ms") {
+    print("hello")
+}
+```
+
+This would print hello after 10 and a half seconds.
+
+## Sets ##
+"Sets" are ways to modify a variable. There are many types, and some we have already mentioned.
+
+### Add ###
+**Usage:** variable += amount  
+**Description:** Adds a given number to another, appends one string to another, or combines two arrays. If the return type is requested, it will be given after the addition.  
+**Example:**  
+```
+variable = 5
+print(variable += 2.65)
+
+variable = "Hello"
+print(variable += " World!")
+
+variable = {1, 2}
+print(variable += {3, 4})
+```
+
+The first will set print and set the value to 7.65  
+The second will set and print "Hello World!"  
+The third will set and print {1, 2, 3, 4}  
+
+### Divide ###
+**Usage:** variable /= amount  
+**Description:** Divides a given number by another.
+**Example:**  
+```
+variable = 5
+print(variable /= 2)
+```
+
+This will print and set the variable to 2.5  
+
+### Multiply ###
+**Usage:** variable *= amount  
+**Description:** Multiplies a given number by another.
+**Example:**  
+```
+variable = 5
+print(variable *= 2)
+```
+
+This will print and set the variable to 10  
+
+### Power ###
+**Usage:** variable ^= amount  
+**Description:** Raises a given number to another.
+**Example:**  
+```
+variable = 5
+print(variable ^= 2)
+```
+
+This will print and set the variable to 25  
+
+### Root ###
+**Usage:** variable `= nthroot  
+**Description:** Roots the number nth times.  
+**Example:**  
+```
+variable = 125
+print(variable `= 3)
+```
+
+This will print and set the variable to 3  
+
+### Subtract ###
+**Usage:** variable -= amount  
+**Description:** Subtracts a given number from another.
+**Example:**  
+```
+variable = 5
+print(variable -= 4)
+```
+
+This will print and set the variable to 1  
+
+### Set ###
+**Usage:** variable = amount  
+**Description:** Sets a given variable to another.
+**Example:**  
+```
+variable = 5
+print(variable)
+```
+
+This will print 5.  
+
+### Set explicit ###
+**Usage:** set("variable", value)  
+**Description:** An explicit set statement. This is useful for reflection, as the variable name is parsed (and therefore must be surrounded in quotes).
+**Example:**  
+```
+set("variable", 5)
+print(variable)
+```
+
+This will print 5, however a more practical example of this is:  
+
+```
+variable1 = "variable2"
+set(variable1, "hello")
+print($variable1)
+print(variable2)
+```
+
+Both of these prints would print hello, and both reference the same variable.  
+
+### While ###
+**Usage:** while (condition) {  
+**Description:** Creates a loop in where the code block will be executed as long as the condition is true (the condition will be re-checked after each loop).  
+**Example:**
+```
+variable = 1
+while (variable++ < 5) {
+    print (variable)  
+}
+```
+
+This would print 1 2 3 4 5 on separate lines.  
+
+### Write File ###
+Documentation needed.
+
+# Sponge Statements #
+Below is a full list of current Sponge statements, what they do, and an example of each.  
+ 
+Most sponge statements have several components, therefore this will be further subdivided into those components. The argument "object" will appear everywhere, these are argument that are optional if you'd like to specify which thing you'd like to check for. If you don't specify, DS will attempt to read your mind.  
+  
+Note: although health, for example, is a property of living entities, you can either use @living("health") which will guess the living entity you are talking about, or you can use @player("health") since players are living entities.    
+  
+All sponge statements are separated from others by beginning with @.  
+Any _\*argument\*_ that is italicized and is surrounded by asterisks is optional.
+
+## Blocks ##
+These are sponge statements for blocks, or locations within the world.
+
+### ID ###
+**Usage:** @block("id") or @block(_\*object\*_, "id")  
+**Description:** Gets the ID of the block's type (e.g. minecraft:stone).  
+
+### Name ###
+**Usage:** @block("name") or @block(_\*object\*_, "name")  
+**Description:** Gets the name of the block's type.  
+
+### Variant ###
+**Usage:** @block("variant") or @block(_\*object\*_, "variant")  
+**Description:** Gets the variant. This is very undocumented within Sponge, so you'll have to platy around with it.  
+
+### Set ###
+**Usage:** @block("set", type) or @block(_\*object\*_, "set", type)  
+**Description:** Sets the block type at the location.  
+**Example:** @block({"world", 0, 0, 0}, "minecraft:stone")  
+
+## Entity ##
+These are entities within the world.  
+
+### Location ###
+**Usage:** @entity("location") or @entity(_\*object\*_, "location")  
+**Description:** Gets the current location/block of the entity.  
+
+### World ###
+**Usage:** @entity("world") or @entity(_\*object\*_, "world")  
+**Description:** Gets the current world of the entity.  
+
+### ID ###
+**Usage:** @entity("type") or @entity(_\*object\*_, "type")  
+**Description:** Gets the entity's type.  
+
+### Uuid ###
+**Usage:** @entity("uuid") or @entity(_\*object\*_, "uuid")  
+**Description:** Gets the UUID (unique identifier) for the entity.  
+
+### Kill ###
+**Usage:** @entity("kill") or @entity(_\*object\*_, "kill")  
+**Description:** Kills the entity. DO NOT try this on players.  
+
+### Rotation ###
+**Usage:** @entity("rotation") or @entity(_\*object\*_, "rotation")  
+**Description:** Gets the rotation of the entity, as a 3D vector (array with 3 things)  
+
+### Direction ###
+**Usage:** @entity("direction") or @entity(_\*object\*_, "direction")  
+**Description:** Gets the direction of the entity, useful for projections.  
+
+### Transform ###
+**Usage:** @entity("transform") or @entity(_\*object\*_, "transform")  
+**Description:** Gets the transform of an entity, it's position rotation and scale.  
+
+### Velocity ###
+**Usage:** @entity("velocity") or @entity(_\*object\*_, "velocity")  
+**Description:** Gets the velocity of the entity, as a 3D vector (array with 3 things)   
+
+### Owner ###
+**Usage:** @entity("owner") or @entity(_\*object\*_, "owner")  
+**Description:** Gets the owner of the tameable entity, if available.  
+
+### Teleport ###
+**Usage:** @entity("teleport", location, _\*safely?\*_) or @entity(_\*object\*_, "teleport", location, _\*safely?\*_)  
+**Description:** Teleports the entity to the location.  
+**Example:**  @entity("teleport", {"world", 0, 80, 0}, true)
+
+### Set Rotation ###
+**Usage:** @entity("setrotation", rotation) or @entity(_\*object\*_, "setrotation", rotation)  
+**Description:** Sets the rotation of the entity, given a 3D array.  
+
+### Set Transform ###
+**Usage:** @entity("settransform", transform) or @entity(_\*object\*_, "settransform", transform)  
+**Description:** Sets the transform of an entity.  
+
+### Set Velocity ###
+**Usage:** @entity("setvelocity") or @entity(_\*object\*_, "setvelocity", velocity)  
+**Description:** Sets the velocity of the entity.  
+
+### Entities Nearby ###
+**Usage:** @entity("near", distance, _\*includeself?\*_) or @entity(_\*object\*_, "near", distance, _\*includeself?\*_)  
+**Description:** Gets an array of all entities that are within a given distance from this entity. If specified (includeself is true), this will also include the entity itself.  
+**Example:** @entity("near", 10) - This will get all entities within a 10 block radius.  
+
+### Set Owner ###
+**Usage:** @entity("setowner", owner) or @entity(_\*object\*_, "setowner", owner)  
+**Description:** Sets the owner of this tameable entity.  
+
+## Event ##
+Documentation needed.
+
+## Explosion ##
+These are sponge statements for an explosion; this will only be able to receive information about the explosion.  
+
+### Origin ###
+**Usage:** @explosion("origin") or @explosion(_\*object\*_, "origin")  
+**Description:** Gets the origin (location) of the blast.  
+
+### Radius ###
+**Usage:** @explosion("radius") or @explosion(_\*object\*_, "radius")  
+**Description:** Gets the radius of the blast.  
+
+### Fire ###
+**Usage:** @explosion("fire") or @explosion(_\*object\*_, "fire")  
+**Description:** Gets if the environment will be inflamed due to the blast.  
+
+### Break Blocks ###
+**Usage:** @explosion("breakblocks") or @explosion(_\*object\*_, "breakblocks")  
+**Description:** Gets if the environment will destroyed due to the blast.  
+
+### Smoke ###
+**Usage:** @explosion("smoke") or @explosion(_\*object\*_, "smoke")  
+**Description:** Gets if smoke will be present due to the blast.  
+
+## Item ##
+These are sponge statements for items within an inventory (stacks).  
+
+### ID ###
+**Usage:** @item("id") or @item(_\*object\*_, "id")  
+**Description:** Gets the id of the item's type (e.g. minecraft:diamond_pickaxe)  
+
+### Name ###
+**Usage:** @item("name") or @item(_\*object\*_, "name")  
+**Description:** Gets the name of the item's type.  
+
+### Amount ###
+**Usage:** @item("amount") or @item(_\*object\*_, "amount")  
+**Description:** Gets the amount of the item in the stack.  
+
+### Damage ###
+**Usage:** @item("damage") or @item(_\*object\*_, "damage")  
+**Description:** Gets the damage (variant) of the stack, as a 16-bit short (integer). By default, this is 0.  
+
+### Display Name ###
+**Usage:** @item("display name") or @item(_\*object\*_, "display name")  
+**Description:** Gets the display name of the item.  
+
+### Lore ###
+**Usage:** @item("lore") or @item(_\*object\*_, "lore")  
+**Description:** Gets the lore of the item.  
+
+### Set Display Name ###
+**Usage:** @item("set display name", displayname) or @item(_\*object\*_, "set display name", displayname)  
+**Description:** Sets the display name for an item.  
+
+### Set Lore ###
+**Usage:** @item("set lore", lore) or @item(_\*object\*_, "set lore", lore)  
+**Description:** Sets the lore for an item. The lore given is just an array of the lines.  
+
+### Set Damage ###
+**Usage:** @item("set damage", damage) or @item(_\*object\*_, "set damage", damage)  
+**Description:** Sets the damage (variant) for the item.  
+
+## Living ##
+These are sponge statements for living entities.  
+
+### Health ###
+**Usage:** @living("health") or @item(_\*object\*_, "health")  
+**Description:** Gets the health of the living entity.  
+
+### Max Health ###
+**Usage:** @living("max health") or @item(_\*object\*_, "max health")  
+**Description:** Gets the maximum health of the living entity.  
+
+### Last Attacker ###
+**Usage:** @living("last attacker") or @item(_\*object\*_, "last attacker")  
+**Description:** Gets the last attacker of the living entity.  
+
+### Last Damage ###
+**Usage:** @living("last damage") or @item(_\*object\*_, "last damage")  
+**Description:** Gets the last damage points the living entity received. 
+
+### Set Health ###
+**Usage:** @living("set health", health) or @item(_\*object\*_, "set health", health)  
+**Description:** Sets the health of the living entity.   
+
+### Set Maximum Health ###
+**Usage:** @living("set max health", maxhealth) or @item(_\*object\*_, "set max health", maxhealth)  
+**Description:** Sets the maximum health of the living entity.   
+
+## Location ##
+These are sponge statements for locations.
+
+## Player ##
+These are sponge statements for players. Note: you can still do @player("health") or @player(_\*player\*_, "health") and other properties similar that aren't distinct to players only.  
+
+### Name ###
+**Usage:** @player("name") or @player(_\*object\*_, "name")  
+**Description:** Gets the name of the player.   
+
+### Uuid ###
+**Usage:** @player("uuid") or @player(_\*object\*_, "uuid")  
+**Description:** Gets the uuid (unique identifier) of the player.  
+
+### Ip ###
+**Usage:** @player("ip") or @player(_\*object\*_, "ip")  
+**Description:** Gets the IP address of the player.  
+
+### Hand ###
+**Usage:** @player("hand") or @player(_\*object\*_, "hand")  
+**Description:** Gets the item (stack) in the player's hand.  
+
+### Helmet ###
+**Usage:** @player("helmet") or @player(_\*object\*_, "helmet")  
+**Description:** Gets the item (stack) present on the player's head.  
+
+### Chest ###
+**Usage:** @player("chest") or @player(_\*object\*_, "chest")  
+**Description:** Gets the item (stack) present on the player's chest.  
+
+### Pants ###
+**Usage:** @player("pants") or @player(_\*object\*_, "pants")  
+**Description:** Gets the item (stack) present on the player's legs.  
+
+### Boots ###
+**Usage:** @player("boots") or @player(_\*object\*_, "boots")  
+**Description:** Gets the item (stack) present on the player's feet.  
+
+### Hunger ###
+**Usage:** @player("hunger") or @player(_\*object\*_, "hunger")  
+**Description:** Gets the hunger (food level) of the player.  
+
+### Saturation ###
+**Usage:** @player("saturation") or @player(_\*object\*_, "saturation")  
+**Description:** Gets the saturation (related to hunger) of the player.  
+
+### Exhaustion ###
+**Usage:** @player("exhaustion") or @player(_\*object\*_, "exhaustion")  
+**Description:** Gets the exhaustion (related to hunger) of the player.  
+
+### Level ###
+**Usage:** @player("level") or @player(_\*object\*_, "level")  
+**Description:** Gets the experience level of the player.  
+
+### Total Experience ###
+**Usage:** @player("totalexp") or @player(_\*object\*_, "totalexp")  
+**Description:** Gets the total experience of the player.  
+
+### Experience Since Level ###
+**Usage:** @player("exp since level") or @player(_\*object\*_, "exp since level")  
+**Description:** Gets the experience gained by the player since they leveled.  
+
+### Permission ###
+**Usage:** @player("permission", permission) or @player(_\*object\*_, "permission", permission)  
+**Description:** Checks if the player has the permission.  
+
+### Set Hunger ###
+**Usage:** @player("set hunger", hunger) or @player(_\*object\*_, "set hunger", hunger)  
+**Description:** Sets the hunger (food level) of the player.   
+
+### Set Saturation ###
+**Usage:** @player("set saturation", saturation) or @player(_\*object\*_, "set saturation", saturation)  
+**Description:** Sets the saturation (related to hunger) of the player.   
+
+### Set Exhaustion ###
+**Usage:** @player("set exhaustion", exhaustion) or @player(_\*object\*_, "set exhaustion", exhaustion)  
+**Description:** Sets the exhaustion (related to hunger) of the player.   
+
+### Kick ###
+**Usage:** @player("kick", _\*message\*_) or @player(_\*object\*_, "kick", _\*message\*_)  
+**Description:** Kicks the player from the server with a message (if specified).  
+
+### Command ###
+**Usage:** @player("command", command) or @player(_\*object\*_, "command", command)  
+**Description:** Forces the player to run a command. Note: Do not add the beginning slash.    
+
+### Give ###
+**Usage:** @player("give", item) or @player(_\*object\*_, "give", item)  
+**Description:** Gives the player the item.   
+**Example:** @player("give", {"type" : "minecraft:stone", "amount" : 5})  
+
+### Take ###
+**Usage:** @player("take", item) or @player(_\*object\*_, "take", item)  
+**Description:** Takes an item from the player.   
+**Example:** @player("take", {"type" : "minecraft:stone", "amount" : 5})  
+
+### Set Level ###
+**Usage:** @player("set level", level) or @player(_\*object\*_, "set level", level)  
+**Description:** Sets the experience level of the player.  
+
+### Set Total Experience ###
+**Usage:** @player("settotalexp") or @player(_\*object\*_, "settotalexp")  
+**Description:** Sets the total experience of the player.  
+
+### Set Experience Since Level ###
+**Usage:** @player("set exp since level", expsincelevel) or @player(_\*object\*_, "set exp since level", expsincelevel)  
+**Description:** Sets the experience gained by the player since they leveled.  
+
+### Set Hand ###
+**Usage:** @player("set hand") or @player(_\*object\*_, "set hand")  
+**Description:** Sets the item (stack) in the player's hand.  
+
+## Server ##
+Documentation needed.
+
+## Source ##
+Documentation needed.
+
+## Transaction ##
+Documentation needed.
+
+## Vector ##
+Documentation needed.
+
+## World ##
+Documentation needed.
+
+## Misc. (not components) ##
+Most, if not all of these standalone statements are within a statement above, but these have been added for convenience.  
+
+### Broadcast ###
+Documentation needed.
+
+### Cancel ###
+Documentation needed.
+
+### Console ###
+Documentation needed.
+
+### Equip ###
+Documentation needed.
+
+### Send ###
+Documentation needed.
