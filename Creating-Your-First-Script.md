@@ -11,7 +11,7 @@ A script file is a file on your desktop/server that contains scripts.
 A cause is an event in Minecraft, such as a player's death or the server starting.
 
 ### Triggers ###
-A trigger is a list of causes, specific to a script, on which it should be executed. For example, a script's trigger may have the causes for when a player dies, or is respawned, and therefore the script will be executed when these occur.
+A [trigger](https://github.com/pqqqqq/DirectScript/wiki/Triggers) is a list of causes, specific to a script, on which it should be executed. For example, a script's trigger may have the causes for when a player dies, or is respawned, and therefore the script will be executed when these occur.
 
 ### Variables ###
 A variable is a memory area that holds a value, and can be called on. Basically, it's something that is named, and has any value. For example, there may be a variable named "fred" with the value 1. We will revisit this in detail later.
@@ -20,7 +20,7 @@ A variable is a memory area that holds a value, and can be called on. Basically,
 An event variable is a variable that is specific to the trigger, and can be utilized. Event variables are called on by adding angle brackets: <"fred">
 
 ### Statements ###
-A statement is a hardcoded (worked into DirectScript) "script" (or function) that can be called on. This is similar to a variable, except when called on, the statement performs some task, and can be given some input on what to perform the task on (parameters). For example, the statement abs() takes some number, and returns the absolute value of that number:
+A [statement](https://github.com/pqqqqq/DirectScript/wiki/Statements) is a hardcoded (worked into DirectScript) "script" (or function) that can be called on. This is similar to a variable, except when called on, the statement performs some task, and can be given some input on what to perform the task on (parameters). For example, the statement abs() takes some number, and returns the absolute value of that number:
 `abs(-5)`
 Would yield 5.
 
@@ -44,6 +44,9 @@ Arrays are a collection of any of the above, itself, or maps. They can have any 
 
 ### Maps ###
 Maps are a collection of mapped entries. Basically, every key its value pair. You can retrieve the value of a value by its corresponding key. In the example, {"hello" : 5, "world", false}, "hello" is paired with 5, and "world" is paired with false.
+
+### Combining data ###
+Data can be combined using [arithmetic operators](https://github.com/pqqqqq/DirectScript/wiki/Operators#arithmetic).
 
 # Getting started #
 After placing the DirectScript.jar file into the mods/ directory, start up your server. You'll notice a scripts/ folder will be created at the root of your server. Any [script file](https://github.com/pqqqqq/DirectScript/wiki/Creating-Your-First-Script#script-files) (which may be embedded inside another directory) contained here, that has the extension .ds, will be executed.
