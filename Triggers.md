@@ -76,6 +76,13 @@ This trigger fires when a player interacts with an entity. This can occur by eit
 	    trigger("interactEntity")  
     }
 
+# Item Drop #
+This trigger fires when an item is dropped on the ground.
+
+    script("Your Item Drop Script Name Here") {  
+        trigger("itemDrop")  
+    }
+
 # Move #
 
 This trigger fires when a player changes location.  
@@ -98,6 +105,20 @@ This trigger fires when a block is placed by a player.
 	    trigger("playerblockplace")  
     }
 
+# Player Chat #
+This trigger fires when a player types a message in game.
+
+    script("Your Player Chat Script Name Here") {  
+	    trigger("playerChat")  
+    }
+
+# Player Join #
+This trigger fires when a player joins the server.
+
+    script("Your Player Join Script Name Here") {  
+	    trigger("playerJoin")  
+    }
+
 # Player Respawn #
 This trigger fires when a player respawns.
 
@@ -111,4 +132,11 @@ This trigger fires at a variable interval. This interval is in miliseconds so ke
     script("Your Timer Script Name Here") {  
 	    trigger("timer")  
 	    timer(1000)
+    }
+
+# Use Item #
+This trigger fires when an item is used by a player, such as eating food.
+
+    script("Your Use Item Script Name Here") {  
+        trigger("useItem")  
     }
