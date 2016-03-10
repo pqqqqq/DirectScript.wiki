@@ -12,13 +12,6 @@ This trigger fires when a block is broken by any means other than a player.
 	    trigger("blockbreak")  
     }
 
-# Block Interact #
-This trigger fires when a player interacts with a block. This can occur by either left clicking or right clicking on a block.
-
-    script("Your Block Interact Script Name Here") {
-	    trigger("interactBlock")
-    }
-
 # Block Place #
 This trigger fires when a block is placed by any means other than a player. This does not include natural growth of flora.
 
@@ -60,6 +53,20 @@ This trigger fires when an explosion occurs.
 
     script("Your Explosion Script Name Here") {  
 	    trigger("explosion")  
+    }
+
+# Hurt #
+This trigger fires when an entity or a player takes damage from another entity or player.
+
+    script("Your Hurt Script Name Here") {  
+        trigger("hurt")  
+    }
+
+# Interact Block #
+This trigger fires when a player interacts with a block. This can occur by either left clicking or right clicking on a block.
+
+    script("Your Block Interact Script Name Here") {
+	    trigger("interactBlock")
     }
 
 # Interact Entity #
