@@ -1,10 +1,10 @@
 Below are some pastebin links to a few scripts created by "G1R-Productions". Some of these scripts may be simple and others complex but feel free to use them to learn Direct Script:
 
-This script is based around players taking damage from different sources and modifying this damage based on the source and the players armor.
+This script is based around players taking damage from different sources and modifying this damage based on the source and the player's armor.
 
 http://pastebin.com/jNLKfwvd
 
-This script is a basic local area chat in which based on the amount of "!" used the range of a players chat is increased from a base value of 15 blocks to a maximum of 75 blocks.
+This script is a basic local area chat in which based on the amount of "!" used the range of a player's chat is increased from a base value of 15 blocks to a maximum of 75 blocks.
 
 http://pastebin.com/ZJBM0Zdt
 
